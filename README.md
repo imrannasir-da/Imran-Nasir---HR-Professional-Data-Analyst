@@ -5,6 +5,7 @@
 - 📫 How to reach me imrannasir26@gmail.com
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+-  Tech Hiring
 
 <!---
 imrannasir-da/imrannasir-da is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
